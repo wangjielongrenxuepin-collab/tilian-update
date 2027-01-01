@@ -1,0 +1,15 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "publishedAt": "2027-01-02",
+  "notes": [
+    "导入改用原生文件选择器：点“选择文档”直接打开手机文件管理器，可多选",
+    "新增“分享到题炼”：微信 / QQ / 文件管理里选中文档，分享或“用其他应用打开”即可导入",
+    "支持 Word 自动编号题号（题号不在文字里也能分题）",
+    "无题号文档按 A/B/C/D 选项块自动分题",
+    "新增“检查更新”，以后新版本 App 里就能发现",
+    "修复大文档解析偏慢、解析失败时没有提示的问题"
+  ],
+  "apkUrl": "https://aka.doubaocdn.com/s/urcjcAaZQ1",
+  "pageUrl": "https://cdn.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/index.html"
+}

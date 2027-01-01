@@ -1,16 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "publishedAt": "2027-01-02",
   "notes": [
-    "导入改用原生文件选择器：点“选择文档”直接打开手机文件管理器，可多选",
-    "新增“分享到题炼”：微信 / QQ / 文件管理里选中文档，分享或“用其他应用打开”即可导入",
-    "新增 Word 样式编号识别（题号用“编号”样式自动生成也能分题）",
-    "支持 Word 自动编号题号与无题号文档按 A/B/C/D 选项块兜底分题",
-    "识别 0 题的文档会显示提取字数 / 段数，并可一键复制提取文字用于反馈",
-    "新增“检查更新”，以后新版本 App 里就能发现",
-    "大文件读取提速（分块从 96KB 提升到 256KB）"
+    "新增「AI 智能识别」：用你在「我的 → AI 配置」里填的接口读文档文字分题，格式乱、题号不规范、题型混杂的资料识别明显更准",
+    "导入页新增 AI 识别开关；每份文档可单独点「用 AI 重新识别」和「本地规则重识别」对比结果",
+    "AI 识别会自动与文档答案区的答案对齐，给缺答案的题补上，并按章节标题分单元",
+    "检查更新改为多镜像并行取最高版本，避免 CDN 缓存滞后导致检查不到新版",
+    "长文档会给出去重提示：只把前约 4 万字交给 AI，后面的段落需分段导入"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/lBRBAN2wp1",
+  "apkUrl": "https://aka.doubaocdn.com/s/DCd8NNVFt5",
   "pageUrl": "https://cdn.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/download.html"
 }

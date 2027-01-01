@@ -60,9 +60,7 @@
       <li>新增“分享到题炼”：在微信 / QQ / 文件管理里选中文档，分享或“用其他应用打开”，文档直接进导入列表</li>
       <li>支持 Word 自动编号 / 样式编号题号：题号不在文字里也能正确分题</li>
       <li>识别 0 题的文档会显示“提取多少字 / 多少段”，并可一键复制提取文字去反馈</li>
-      <li>没有题号的文档，会按 A/B/C/D 选项块自动分题（入库前建议抽查）</li>
       <li>App 内新增“检查更新”，以后有新版本可直接在 App 里发现</li>
-      <li>修复大文档解析偏慢、失败时没有提示的问题</li>
     </ul>
   </div>
 
@@ -98,5 +96,35 @@
 
   <footer>题炼 手机版 · 本页与 App 内“检查更新”读取同一个版本清单 · 下载页</footer>
 </div>
+<script>
+/* 页面自更新：读取线上版本清单，自动把下载按钮换成最新包，避免 CDN 缓存导致旧页面挂旧链接 */
+(async function () {
+  try {
+    var urls = [
+      'https://raw.githubusercontent.com/wangjielongrenxuepin-collab/tilian-update/main/version.json?t=',
+      'https://fastly.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/version.json?t=',
+      'https://cdn.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/version.json?t='
+    ];
+    for (var i = 0; i < urls.length; i++) {
+      try {
+        var r = await fetch(urls[i] + Date.now(), { cache: 'no-store' });
+        if (!r.ok) continue;
+        var d = await r.json();
+        if (!d || !d.apkUrl) continue;
+        var name = d.versionName || '';
+        Array.prototype.forEach.call(document.querySelectorAll('a.btn.orange'), function (a) {
+          a.href = d.apkUrl;
+          if (name) a.textContent = '下载 ' + name + ' 安装包（APK）';
+        });
+        var vb = document.querySelector('.ver b');
+        if (vb && name) vb.textContent = '最新版 ' + name;
+        var tag = document.querySelector('.ver .tag');
+        if (tag && d.publishedAt) tag.textContent = d.publishedAt + ' 发布';
+        return;
+      } catch (e) { /* 换下一个镜像 */ }
+    }
+  } catch (e) { /* 保持静态内容 */ }
+})();
+</script>
 </body>
 </html>

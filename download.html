@@ -2,118 +2,17 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>题炼 手机版 · 下载与更新</title>
-<meta name="theme-color" content="#1F4D3D">
-<style>
-  :root{--ink:#1F4D3D;--paper:#F5F1E6;--card:#FFFDF8;--line:#E4DCC9;--orange:#D9773B;--muted:#7C8471}
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  body{margin:0;background:var(--paper);color:#243024;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;line-height:1.65}
-  .wrap{max-width:680px;margin:0 auto;padding:0 18px 56px}
-  header{background:var(--ink);color:#F6EFE0;padding:34px 18px 30px;border-bottom-left-radius:26px;border-bottom-right-radius:26px}
-  header .eyebrow{font-size:11px;letter-spacing:.22em;opacity:.75}
-  header h1{margin:6px 0;font-size:30px}
-  header p{margin:0;opacity:.85;font-size:13.5px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:18px}
-  .ver{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-  .ver b{font-size:22px;color:var(--ink)}
-  .tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;background:#E7F0E9;color:#23533F;border:1px solid #CFE2D5}
-  .btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;text-decoration:none;font-weight:650;font-size:16px;background:var(--ink);color:#F7F1E4;margin-top:14px}
-  .btn.orange{background:var(--orange)}
-  .btn.ghost{background:#F1EBDD;color:var(--ink);border:1px solid var(--line)}
-  ul{padding-left:18px;margin:10px 0 0} li{margin:4px 0;font-size:14px}
-  .small{font-size:13px;color:var(--muted)}
-  ol{padding-left:20px;font-size:14px}
-  footer{text-align:center;color:#8C9384;font-size:12px;margin-top:26px}
-</style>
+<meta http-equiv="refresh" content="0;url=https://aka.doubaocdn.com/s/UUt2Wu2VMX">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1F4D3D;color:#F6EFE0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;text-align:center;padding:24px}a{color:#F0B27A}</style>
 </head>
 <body>
-<header>
-  <div class="wrap" style="padding:0">
-    <div class="eyebrow">TILIAN · ANDROID</div>
-    <h1>题炼 手机版</h1>
-    <p>把 Word / PDF 变题库（扫描件、公式图也能读）· 陪练 + 考试 + AI 解析</p>
-  </div>
-</header>
-<div class="wrap">
-  <div class="card">
-    <div class="ver"><b id="vName">最新版 1.0.4</b><span class="tag" id="vDate">2027-01-02 发布</span></div>
-    <div class="small" style="margin-top:4px">约 2.1 MB · 支持 Android 7.0 及以上 · 不需要 Python 或电脑</div>
-    <a class="btn orange" id="vBtn" href="https://aka.doubaocdn.com/s/r3jVVVyLlb">下载 1.0.4 安装包（APK）</a>
-    <a class="btn ghost" href="#help">安装提示与常见问题</a>
-  </div>
-
-  <div class="card">
-    <b id="vNotesTitle">这次更新了什么（1.0.4）：图片文档也能读</b>
-    <ul id="vNotes">
-      <li>扫描版 PDF、整页图片、Word 里嵌的公式图 / 截图，现在都能识别成题目</li>
-      <li>纯图片文档自动走看图识别；文字多但带公式图的资料，卡片显示「图片 N 张」，点「AI 识图识别」补识别</li>
-      <li>AI 配置新增「识图模型」：留空用原模型，需支持看图（qwen-vl-plus / gpt-4o-mini）</li>
-      <li>重写 PDF 文字提取，修掉文字型 PDF 被误判成图片版、明明有文字却「识别 0 题」的问题</li>
-      <li>纯图片文档按文件名推断科目，不再一律「未分类科目」</li>
-    </ul>
-  </div>
-
-  <div class="card" id="help">
-    <b>安装提示</b>
-    <ol>
-      <li>在手机浏览器打开本页，点上面的橙色按钮下载。</li>
-      <li>下载完点开 apk；提示“未知来源”时允许本次安装。</li>
-      <li>自签名包，未上架应用商店，出现安全提示属正常；覆盖安装会保留已有题库。</li>
-    </ol>
-    <b style="display:block;margin-top:14px">导入文档的两种方式</b>
-    <ol>
-      <li>App 内「导入 → 选择文档」，系统文件管理器里勾选（可多选，最多 20 份）。</li>
-      <li>微信 / QQ 里打开文档 → 右上角“…” → 用其他应用打开 / 分享 → 选「题炼」。</li>
-    </ol>
-    <div class="small" style="margin-top:10px">微信文件常在私有目录，系统选择器可能看不到，这时用“分享到题炼”最稳。</div>
-  </div>
-
-  <div class="card">
-    <b>常见问题</b>
-    <ul>
-      <li>图片版文档识别 0 题：AI 配置里的识图模型要支持看图（qwen-vl-plus / gpt-4o-mini 这类），DeepSeek 不支持看图。</li>
-      <li>提示“这个 PDF 既读不到文字也渲染不出页面”：文档加密或损坏，换个 PDF。</li>
-      <li>AI 识图按张计费：一份文档最多 8 张图，整本书建议按章拆开导入。</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <b>给同学用</b>
-    <div class="small">安装包不含个人题库与答题记录，各自导入自己的文档即可；AI 解析各自填自己的 Key（只存本机）。</div>
-  </div>
-
-  <footer>题炼 手机版 · 本页与 App 内「检查更新」读取同一个版本清单</footer>
+<div>
+  <h1 style="font-size:24px;margin:0 0 10px">题炼 手机版</h1>
+  <p style="opacity:.85;margin:0 0 18px">正在打开下载页…</p>
+  <p><a href="https://aka.doubaocdn.com/s/UUt2Wu2VMX">点这里打开下载页</a></p>
+  <p style="font-size:13px;opacity:.7">或直接下载：<a href="https://aka.doubaocdn.com/s/r3jVVVyLlb">最新安装包（APK）</a></p>
 </div>
-<script>
-/* 打开页面就拉线上 version.json：版本号、日期、按钮链接、更新说明全部以清单为准 */
-(async function () {
-  var urls = [
-    'https://raw.githubusercontent.com/wangjielongrenxuepin-collab/tilian-update/main/version.json?t=',
-    'https://fastly.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/version.json?t=',
-    'https://cdn.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/version.json?t='
-  ];
-  for (var i = 0; i < urls.length; i++) {
-    try {
-      var r = await fetch(urls[i] + Date.now(), { cache: 'no-store' });
-      if (!r.ok) continue;
-      var d = await r.json();
-      if (!d || !d.apkUrl) continue;
-      var name = d.versionName || '';
-      var btn = document.getElementById('vBtn');
-      if (btn) { btn.href = d.apkUrl; btn.textContent = '下载 ' + name + ' 安装包（APK）'; }
-      var vn = document.getElementById('vName');
-      if (vn && name) vn.textContent = '最新版 ' + name;
-      var vd = document.getElementById('vDate');
-      if (vd && d.publishedAt) vd.textContent = d.publishedAt + ' 发布';
-      var nt = document.getElementById('vNotesTitle');
-      if (nt && name) nt.textContent = '这次更新了什么（' + name + '）';
-      var ul = document.getElementById('vNotes');
-      if (ul && d.notes && d.notes.length) ul.innerHTML = d.notes.map(function (n) { return '<li>' + n + '</li>'; }).join('');
-      return;
-    } catch (e) { /* 换镜像 */ }
-  }
-})();
-</script>
 </body>
 </html>

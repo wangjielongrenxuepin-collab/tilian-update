@@ -1,14 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "publishedAt": "2027-01-02",
   "notes": [
-    "新增「AI 智能识别」：用你在「我的 → AI 配置」里填的接口读文档文字分题，格式乱、题号不规范、题型混杂的资料识别明显更准",
-    "导入页新增 AI 识别开关；每份文档可单独点「用 AI 重新识别」和「本地规则重识别」对比结果",
-    "AI 识别会自动与文档答案区的答案对齐，给缺答案的题补上，并按章节标题分单元",
-    "检查更新改为多镜像并行取最高版本，避免 CDN 缓存滞后导致检查不到新版",
-    "长文档会给出去重提示：只把前约 4 万字交给 AI，后面的段落需分段导入"
+    "新增看图识别：扫描版 PDF、整页图片、Word 里嵌的公式图/截图都能读成题目",
+    "纯图片文档自动走识图；文字多但带公式图的资料，卡片显示「图片 N 张」，点「AI 识图识别」补识别",
+    "AI 配置新增「识图模型」（留空用原模型，需支持看图，如 qwen-vl-plus / gpt-4o-mini）",
+    "重写 PDF 文字提取，修掉文字型 PDF 被误判成图片版、明明有文字却识别 0 题的问题",
+    "纯图片文档按文件名推断科目，不再一律“未分类科目”"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/DCd8NNVFt5",
+  "apkUrl": "https://aka.doubaocdn.com/s/r3jVVVyLlb",
   "pageUrl": "https://cdn.jsdelivr.net/gh/wangjielongrenxuepin-collab/tilian-update@main/poster.svg"
 }

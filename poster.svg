@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" font-family="'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F4D3D"/><stop offset="1" stop-color="#12332a"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="1080" fill="url(#bg)"/>
+  <rect x="40" y="40" width="640" height="1000" rx="28" fill="#FFFDF8" opacity="0.97"/>
+
+  <text x="80" y="120" fill="#D9773B" font-size="20" letter-spacing="6">TILIAN · ANDROID</text>
+  <text x="80" y="180" fill="#1F4D3D" font-size="46" font-weight="bold">题炼 手机版</text>
+  <text x="80" y="222" fill="#5C6B58" font-size="20">Word / PDF 变题库 · 陪练 + 考试 + AI 解析</text>
+
+  <text x="80" y="292" fill="#1F4D3D" font-size="30" font-weight="bold">最新版 1.0.3</text>
+  <text x="300" y="292" fill="#7C8471" font-size="18">2027-01-02 发布 · 约 2.1MB · Android 7.0+</text>
+
+  <a href="https://aka.doubaocdn.com/s/DCd8NNVFt5">
+    <rect x="80" y="322" width="560" height="88" rx="18" fill="#D9773B"/>
+    <text x="360" y="377" fill="#FFF8EC" font-size="28" font-weight="bold" text-anchor="middle">点这里下载 1.0.3 安装包（APK）</text>
+  </a>
+
+  <text x="80" y="470" fill="#1F4D3D" font-size="24" font-weight="bold">这次更新了什么</text>
+  <text x="80" y="512" fill="#3B4A38" font-size="19">1. 新增「AI 智能识别」：填自己的 AI 接口后，由 AI 读</text>
+  <text x="80" y="542" fill="#3B4A38" font-size="19">   文档文字分题，格式乱、题号不规范也能认</text>
+  <text x="80" y="582" fill="#3B4A38" font-size="19">2. 导入页可开关 AI 识别；每份文档还能单独</text>
+  <text x="80" y="612" fill="#3B4A38" font-size="19">   「用 AI 重新识别」和「本地规则重识别」对比</text>
+  <text x="80" y="652" fill="#3B4A38" font-size="19">3. AI 结果与文档答案区对齐，自动补答案、按章节分单元</text>
+  <text x="80" y="692" fill="#3B4A38" font-size="19">4. 检查更新多镜像取最高版本，不会再漏掉新版</text>
+  <text x="80" y="732" fill="#3B4A38" font-size="19">5. 支持 Word 自动编号 / 样式编号题号，0 题可诊断反馈</text>
+
+  <text x="80" y="800" fill="#1F4D3D" font-size="22" font-weight="bold">安装提示</text>
+  <text x="80" y="838" fill="#5C6B58" font-size="18">点上面橙色按钮下载 → 打开 apk → 允许“未知来源”安装</text>
+  <text x="80" y="868" fill="#5C6B58" font-size="18">自签名包，未上架商店，出现安全提示属正常</text>
+
+  <text x="80" y="930" fill="#1F4D3D" font-size="22" font-weight="bold">给同学用</text>
+  <text x="80" y="968" fill="#5C6B58" font-size="18">安装包不含个人题库与记录；AI 解析各自填自己的 Key</text>
+  <text x="80" y="998" fill="#5C6B58" font-size="18">把本页网址或安装包直接发给他们即可</text>
+
+  <text x="80" y="1050" fill="#8C9384" font-size="16">App 内「我的 → 版本与更新 → 检查更新」可自动发现新版</text>
+</svg>

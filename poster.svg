@@ -12,7 +12,7 @@
   <text x="80" y="222" fill="#5C6B58" font-size="20">Word / PDF 变题库 · 陪练 + 考试 + AI 解析</text>
 
   <text x="80" y="292" fill="#1F4D3D" font-size="30" font-weight="bold">最新版 1.0.3</text>
-  <text x="300" y="292" fill="#7C8471" font-size="18">2027-01-02 发布 · 约 2.1MB · Android 7.0+</text>
+  <text x="322" y="292" fill="#7C8471" font-size="18">2027-01-02 发布 · 约 2.1MB · Android 7.0+</text>
 
   <a href="https://aka.doubaocdn.com/s/DCd8NNVFt5">
     <rect x="80" y="322" width="560" height="88" rx="18" fill="#D9773B"/>
@@ -36,5 +36,5 @@
   <text x="80" y="968" fill="#5C6B58" font-size="18">安装包不含个人题库与记录；AI 解析各自填自己的 Key</text>
   <text x="80" y="998" fill="#5C6B58" font-size="18">把本页网址或安装包直接发给他们即可</text>
 
-  <text x="80" y="1050" fill="#8C9384" font-size="16">App 内「我的 → 版本与更新 → 检查更新」可自动发现新版</text>
+  <text x="80" y="1024" fill="#8C9384" font-size="16">App 内「我的 → 版本与更新 → 检查更新」可自动发现新版</text>
 </svg>
